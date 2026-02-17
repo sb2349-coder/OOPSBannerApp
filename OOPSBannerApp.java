@@ -1,6 +1,6 @@
 /**
- * OOPSBannerApp is a simple Java application
- * that prints "OOPS" to the console.
+ * OOPSBannerApp prints OOPS and displays
+ * a large ASCII banner using '*' characters.
  */
 public class OOPSBannerApp {
 
@@ -9,6 +9,17 @@ public class OOPSBannerApp {
      * @param args command line arguments
      */
     public static void main(String[] args) {
+
+        // UC1 output
         System.out.println("OOPS");
+
+        // UC2 Banner (7 lines)
+        System.out.println(" *****   *****   *****   ***** ");
+        System.out.println("*     * *     * *     * *     *");
+        System.out.println("*     * *     * *     * *      ");
+        System.out.println("*     * *     * *****   *****  ");
+        System.out.println("*     * *     * *             *");
+        System.out.println("*     * *     * *     * *     *");
+        System.out.println(" *****   *****   *****   ***** ");
     }
 }
